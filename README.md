@@ -6,7 +6,7 @@ Install the signed macOS desktop app (`ren.app`, Apple Silicon):
 brew install --cask renhq-dev/tap/ren
 ```
 
-`ren.app` connects to a local or remote `ren` server. Install and start the server with:
+`ren.app` connects to the `ren` server on this Mac. With Node 22.16 or later, install and start it with:
 
 ```sh
 npm install --global renhq
