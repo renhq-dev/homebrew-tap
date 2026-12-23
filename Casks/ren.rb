@@ -1,6 +1,6 @@
 cask "ren" do
-  version "0.0.1"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.1.0"
+  sha256 "967c649241f86c663bd79f0cc8c84ed3606bf5b59689dbd7cd0a4d4ab4acff52"
 
   url "https://github.com/renhq-dev/ren/releases/download/v#{version}/ren_#{version}_aarch64.dmg"
   name "ren"
@@ -14,7 +14,7 @@ cask "ren" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: ">= :sonoma"
 
   app "ren.app"
 
