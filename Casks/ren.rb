@@ -1,6 +1,6 @@
 cask "ren" do
-  version "0.2.0"
-  sha256 "d325fecc981b782bf2530172515014ec52a9e556b1a41326207f886d5e7e9a16"
+  version "0.3.0"
+  sha256 "291ed5272b07e24af23d00701c05bc9682215fc0258dc5bc15f378d79230bc7b"
 
   url "https://github.com/renhq-dev/ren/releases/download/v#{version}/ren_#{version}_aarch64.dmg"
   name "ren"
