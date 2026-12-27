@@ -1,6 +1,6 @@
 cask "ren" do
-  version "0.3.0"
-  sha256 "291ed5272b07e24af23d00701c05bc9682215fc0258dc5bc15f378d79230bc7b"
+  version "0.4.0"
+  sha256 "91efe6b67b2ad0400e4322ff051db31ecdad983dcb54f6b63c47bc0808fcdff4"
 
   url "https://github.com/renhq-dev/ren/releases/download/v#{version}/ren_#{version}_aarch64.dmg"
   name "ren"
@@ -28,7 +28,7 @@ cask "ren" do
   ]
 
   caveats <<~EOS
-    ren.app connects to ren's server on this Mac. With Node 22.16 or later, install and start it with:
+    ren.app connects to ren's server on this Mac. With Node 22.18 or later, install and start it with:
       npm install --global renhq
       ren service install
   EOS
